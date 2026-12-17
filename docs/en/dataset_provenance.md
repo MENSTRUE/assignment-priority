@@ -10,7 +10,8 @@ The Kaggle input bundle `/kaggle/input/datasets/loliwibu/day-65-dataset/day65_as
 2. **Auxiliary Audited Source 1 — `task_scheduling_priority/` (Excluded from Training)**
    - **Files:** `cloud_task_scheduling_dataset.csv` (`1,000` rows, 9 cols, 2 classes) and `cloud_task_scheduling_dataset_20k.csv` (`20,000` rows, 9 cols, 2 classes).
    - **Exclusion Reason:** Cloud VM scheduling domain with only 2 priority classes.
-   - **Original Upstream Source & License:** **Unverified** in local experiment logs.
+   - **Original Upstream Source (Verified):** [Cloud Task Scheduling Dataset — `ziya07/cloud-task-scheduling-dataset` (Kaggle)](https://www.kaggle.com/datasets/ziya07/cloud-task-scheduling-dataset)
+   - **License:** Formal license text is not recorded in `reports/dataset_audit.json`; inspect directly on the Kaggle dataset page above.
 3. **Auxiliary Audited Source 2 — `oulad_full_32k_students/` (Excluded from Training)**
    - **Files:** 7 CSV tables (`assessments.csv`, `courses.csv`, `studentAssessment.csv`, `studentInfo.csv`, `studentRegistration.csv`, `studentVle.csv` 10.65M rows, `vle.csv`).
    - **Original Upstream Source (Verified):** [Open University Learning Analytics Dataset (OULAD)](https://analyse.kmi.open.ac.uk/open_dataset) — Kuzilek, Hlosta & Zdrahal (2017), *Scientific Data* 4:170171.
