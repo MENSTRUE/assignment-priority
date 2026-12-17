@@ -1,0 +1,4 @@
+priority_class,precision,recall,f1,support
+low,0.6266,0.8959,0.7374,221
+medium,0.9721,0.9068,0.9383,998
+high,1.0,0.8993,0.947,278

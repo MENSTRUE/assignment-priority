@@ -1,0 +1,5 @@
+flowchart LR
+    A[Input Tugas: Deskripsi, Kategori, Tenggat] --> B[feature_encoder.json]
+    B --> C[ONNX Runtime assignment_priority.onnx]
+    C --> D[Priority Band: LOW / MEDIUM / HIGH + Confidence]
+    D --> E[Sorted Study Queue & CSV Export]

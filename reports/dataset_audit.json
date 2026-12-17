@@ -1,0 +1,32 @@
+{
+  "primary_source": "ai_task_priority/daily_life_tasks_10000.csv",
+  "target_column_raw": "Priority",
+  "rows_before_dedup": 10000,
+  "exact_duplicates_removed": 26,
+  "clean_rows_used": 9974,
+  "raw_feature_columns": [
+    "Task",
+    "Category"
+  ],
+  "classes": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "class_counts": {
+    "medium": 6647,
+    "high": 1853,
+    "low": 1474
+  },
+  "excluded_auxiliary_sources": [
+    "oulad_full_32k_students/assessments.csv",
+    "oulad_full_32k_students/courses.csv",
+    "oulad_full_32k_students/studentAssessment.csv",
+    "oulad_full_32k_students/studentInfo.csv",
+    "oulad_full_32k_students/studentRegistration.csv",
+    "oulad_full_32k_students/studentVle.csv",
+    "oulad_full_32k_students/vle.csv",
+    "task_scheduling_priority/cloud_task_scheduling_dataset.csv",
+    "task_scheduling_priority/cloud_task_scheduling_dataset_20k.csv"
+  ]
+}

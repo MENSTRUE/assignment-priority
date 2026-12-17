@@ -1,0 +1,26 @@
+{
+  "config": {
+    "data_root": "/kaggle/input/datasets/loliwibu/day-65-dataset",
+    "subpath": "day65_assignment_priority",
+    "out_dir": "/kaggle/working/day65_assignment_priority",
+    "seed": 42,
+    "max_rows": 20000,
+    "train_ratio": 0.7,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+    "mlp_epochs": 24,
+    "mlp_batch_size": 128,
+    "mlp_lr": 0.0015,
+    "tfidf_text_dims": 128
+  },
+  "environment": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "cpu_count": 4,
+    "smoke_test": false
+  }
+}

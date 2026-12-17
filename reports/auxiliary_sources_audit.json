@@ -1,0 +1,186 @@
+[
+  {
+    "source_folder": "ai_task_priority",
+    "file": "daily_life_tasks_10000.csv",
+    "rows": 10000,
+    "cols": 3,
+    "columns": [
+      "Task",
+      "Category",
+      "Priority"
+    ],
+    "detected_target_col": "Priority",
+    "valid_priority_rows": 10000,
+    "unique_priority_classes": 3,
+    "is_task_domain": true
+  },
+  {
+    "source_folder": "oulad_full_32k_students",
+    "file": "assessments.csv",
+    "rows": 206,
+    "cols": 6,
+    "columns": [
+      "code_module",
+      "code_presentation",
+      "id_assessment",
+      "assessment_type",
+      "date",
+      "weight"
+    ],
+    "detected_target_col": null,
+    "valid_priority_rows": 0,
+    "unique_priority_classes": 0,
+    "is_task_domain": false
+  },
+  {
+    "source_folder": "oulad_full_32k_students",
+    "file": "courses.csv",
+    "rows": 22,
+    "cols": 3,
+    "columns": [
+      "code_module",
+      "code_presentation",
+      "module_presentation_length"
+    ],
+    "detected_target_col": null,
+    "valid_priority_rows": 0,
+    "unique_priority_classes": 0,
+    "is_task_domain": false
+  },
+  {
+    "source_folder": "oulad_full_32k_students",
+    "file": "studentAssessment.csv",
+    "rows": 173912,
+    "cols": 5,
+    "columns": [
+      "id_assessment",
+      "id_student",
+      "date_submitted",
+      "is_banked",
+      "score"
+    ],
+    "detected_target_col": null,
+    "valid_priority_rows": 0,
+    "unique_priority_classes": 0,
+    "is_task_domain": false
+  },
+  {
+    "source_folder": "oulad_full_32k_students",
+    "file": "studentInfo.csv",
+    "rows": 32593,
+    "cols": 12,
+    "columns": [
+      "code_module",
+      "code_presentation",
+      "id_student",
+      "gender",
+      "region",
+      "highest_education",
+      "imd_band",
+      "age_band",
+      "num_of_prev_attempts",
+      "studied_credits",
+      "disability",
+      "final_result"
+    ],
+    "detected_target_col": null,
+    "valid_priority_rows": 0,
+    "unique_priority_classes": 0,
+    "is_task_domain": false
+  },
+  {
+    "source_folder": "oulad_full_32k_students",
+    "file": "studentRegistration.csv",
+    "rows": 32593,
+    "cols": 5,
+    "columns": [
+      "code_module",
+      "code_presentation",
+      "id_student",
+      "date_registration",
+      "date_unregistration"
+    ],
+    "detected_target_col": null,
+    "valid_priority_rows": 0,
+    "unique_priority_classes": 0,
+    "is_task_domain": false
+  },
+  {
+    "source_folder": "oulad_full_32k_students",
+    "file": "studentVle.csv",
+    "rows": 10655280,
+    "cols": 6,
+    "columns": [
+      "code_module",
+      "code_presentation",
+      "id_student",
+      "id_site",
+      "date",
+      "sum_click"
+    ],
+    "detected_target_col": null,
+    "valid_priority_rows": 0,
+    "unique_priority_classes": 0,
+    "is_task_domain": false
+  },
+  {
+    "source_folder": "oulad_full_32k_students",
+    "file": "vle.csv",
+    "rows": 6364,
+    "cols": 6,
+    "columns": [
+      "id_site",
+      "code_module",
+      "code_presentation",
+      "activity_type",
+      "week_from",
+      "week_to"
+    ],
+    "detected_target_col": null,
+    "valid_priority_rows": 0,
+    "unique_priority_classes": 0,
+    "is_task_domain": false
+  },
+  {
+    "source_folder": "task_scheduling_priority",
+    "file": "cloud_task_scheduling_dataset.csv",
+    "rows": 1000,
+    "cols": 9,
+    "columns": [
+      "Task_ID",
+      "CPU_Usage (%)",
+      "RAM_Usage (MB)",
+      "Disk_IO (MB/s)",
+      "Network_IO (MB/s)",
+      "Priority",
+      "VM_ID",
+      "Execution_Time (s)",
+      "Target (Optimal Scheduling)"
+    ],
+    "detected_target_col": "Priority",
+    "valid_priority_rows": 1000,
+    "unique_priority_classes": 2,
+    "is_task_domain": true
+  },
+  {
+    "source_folder": "task_scheduling_priority",
+    "file": "cloud_task_scheduling_dataset_20k.csv",
+    "rows": 20000,
+    "cols": 9,
+    "columns": [
+      "Task_ID",
+      "CPU_Usage (%)",
+      "RAM_Usage (MB)",
+      "Disk_IO (MB/s)",
+      "Network_IO (MB/s)",
+      "Priority",
+      "VM_ID",
+      "Execution_Time (s)",
+      "Target (Optimal Scheduling)"
+    ],
+    "detected_target_col": "Priority",
+    "valid_priority_rows": 20000,
+    "unique_priority_classes": 2,
+    "is_task_domain": true
+  }
+]

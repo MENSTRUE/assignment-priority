@@ -1,0 +1,7 @@
+{
+  "champion_model": "tabular_mlp_pytorch",
+  "selected_on": "validation_macro_f1",
+  "val_macro_f1": 0.8706591061123841,
+  "val_balanced_acc": 0.9048788726499386,
+  "val_accuracy": 0.8997326203208557
+}

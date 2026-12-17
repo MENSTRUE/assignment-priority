@@ -1,0 +1,35 @@
+{
+  "n_test": 1497,
+  "champion_model": "tabular_mlp_pytorch",
+  "test_metrics": {
+    "macro_f1": 0.8742366232504984,
+    "balanced_acc": 0.9006739348680107,
+    "accuracy": 0.9038076152304609
+  },
+  "ci95_test_macro_f1": [
+    0.8575759086980563,
+    0.8926686063412773
+  ],
+  "classes": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "confusion_matrix": [
+    [
+      198,
+      23,
+      0
+    ],
+    [
+      93,
+      905,
+      0
+    ],
+    [
+      25,
+      3,
+      250
+    ]
+  ]
+}

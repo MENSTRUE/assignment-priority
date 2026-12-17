@@ -1,0 +1,4 @@
+split,high,low,medium,total
+test,278,221,998,1497
+train,1297,1032,4652,6981
+val,278,221,997,1496

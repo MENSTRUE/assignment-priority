@@ -1,0 +1,18 @@
+{
+  "onnx_file": "assignment_priority.onnx",
+  "exported_architecture": "tabular_mlp_pytorch",
+  "matches_validation_champion": true,
+  "size_bytes": 109536,
+  "size_kb": 109.54,
+  "input_name": "features",
+  "input_shape": [
+    "batch",
+    135
+  ],
+  "output_names": [
+    "logits"
+  ],
+  "max_abs_diff": 2.9802322387695312e-08,
+  "median_ms_cpu": 0.029272999995555438,
+  "passed": true
+}
