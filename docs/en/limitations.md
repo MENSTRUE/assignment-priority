@@ -4,5 +4,5 @@
 2. **Low-Class Precision (`0.6266`):** Inverse-frequency class weighting boosts `low` recall (`0.8959`) at the expense of precision.
 3. **No Numeric Deadline Feature:** `deadline_note` is a UI context field only and is not fed into the ONNX tensor.
 4. **English Domain Scope:** Indonesian task descriptions fall outside the trained 128-token TF-IDF vocabulary.
-5. **Incomplete Primary Upstream Metadata:** Upstream URLs for OULAD and `task_scheduling_priority` (`ziya07/cloud-task-scheduling-dataset`) are verified, while the original Kaggle URL and license for `daily_life_tasks_10000.csv` remain unrecorded in local logs.
+5. **Formal Kaggle License Verification:** All 3 upstream URLs are verified (`ahsankhan999/ai-task-priority-prediction-dataset`, `ziya07/cloud-task-scheduling-dataset`, and OULAD), while formal license text for the two Kaggle datasets is not automatically logged in `reports/dataset_audit.json`.
 6. **Claim Boundaries:** Does not claim automated LMS/calendar sync, completion-time estimation, or campus production readiness.

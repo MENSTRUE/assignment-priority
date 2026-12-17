@@ -5,8 +5,8 @@ Bundel input Kaggle `/kaggle/input/datasets/loliwibu/day-65-dataset/day65_assign
 
 1. **Korpus Utama Terpilih — `ai_task_priority/daily_life_tasks_10000.csv`**
    - **Volume & Skema:** `10.000` baris, 3 kolom (`Task`, `Category`, `Priority`) dengan 3 kelas lengkap (`low`, `medium`, `high`).
-   - **Sumber Hulu Asli:** **Belum terverifikasi** (URL & pemilik dataset Kaggle asli tidak terekam di `reports/dataset_audit.json`). Diperlukan pencatatan URL halaman dataset hulu resmi sebelum distribusi komersial.
-   - **Lisensi:** **Belum terverifikasi** — wajib diperiksa pada halaman sumber asli.
+   - **Sumber Hulu Asli (Terverifikasi):** [AI Task Priority Prediction Dataset — `ahsankhan999/ai-task-priority-prediction-dataset` (Kaggle)](https://www.kaggle.com/datasets/ahsankhan999/ai-task-priority-prediction-dataset)
+   - **Lisensi:** Teks lisensi formal belum tercatat di `reports/dataset_audit.json`; periksa langsung pada halaman Kaggle di atas.
 2. **Sumber Audit Tambahan 1 — `task_scheduling_priority/` (Tidak Dilatih)**
    - **File:** `cloud_task_scheduling_dataset.csv` (`1.000` baris, 9 kolom, 2 kelas) dan `cloud_task_scheduling_dataset_20k.csv` (`20.000` baris, 9 kolom, 2 kelas).
    - **Alasan Pengecualian:** Domain *cloud VM scheduling* dengan hanya 2 kelas prioritas.

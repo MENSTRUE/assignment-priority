@@ -5,8 +5,8 @@ The Kaggle input bundle `/kaggle/input/datasets/loliwibu/day-65-dataset/day65_as
 
 1. **Primary Selected Corpus — `ai_task_priority/daily_life_tasks_10000.csv`**
    - **Volume & Schema:** `10,000` rows, 3 columns (`Task`, `Category`, `Priority`) covering all 3 priority classes (`low`, `medium`, `high`).
-   - **Original Upstream Source:** **Unverified** (original Kaggle author/URL is not recorded in `reports/dataset_audit.json`). Must be verified by the project owner prior to commercial distribution.
-   - **License:** **Unverified** — check the original upstream dataset page.
+   - **Original Upstream Source (Verified):** [AI Task Priority Prediction Dataset — `ahsankhan999/ai-task-priority-prediction-dataset` (Kaggle)](https://www.kaggle.com/datasets/ahsankhan999/ai-task-priority-prediction-dataset)
+   - **License:** Formal license text is not recorded in `reports/dataset_audit.json`; inspect directly on the Kaggle dataset page above.
 2. **Auxiliary Audited Source 1 — `task_scheduling_priority/` (Excluded from Training)**
    - **Files:** `cloud_task_scheduling_dataset.csv` (`1,000` rows, 9 cols, 2 classes) and `cloud_task_scheduling_dataset_20k.csv` (`20,000` rows, 9 cols, 2 classes).
    - **Exclusion Reason:** Cloud VM scheduling domain with only 2 priority classes.

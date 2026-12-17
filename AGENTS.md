@@ -18,7 +18,7 @@
 ## 4. Before–Now–Next
 - **Before:** Majority baseline (`Val Macro-F1 = 0.2666`, always predicting `medium`).
 - **Now:** Clean `9,974`-task corpus (`26` duplicates removed), `tabular_mlp_pytorch` champion (`Val Macro-F1 = 0.8707`, `Test Macro-F1 = 0.8742`, `Test BalAcc = 0.9007`, `Test Acc = 0.9038`), ONNX CPU export (`diff = 2.98e-08`, `0.03 ms` CPU), FastAPI + React studio (`verify_repo.py` and `5/5 pytest` passing).
-- **Next:** Shorten UI presets in `backend/app/core/presets.py` to match the `2–4` word training distribution, address length-feature OOD bias (`txt__char_len`), and record verified upstream Kaggle URLs/licenses for `daily_life_tasks_10000.csv`.
+- **Next:** Shorten UI presets in `backend/app/core/presets.py` to match the `2–4` word training distribution, address length-feature OOD bias (`txt__char_len`), and add numeric deadline features.
 
 ## 5. Dataset Handling, Leakage Prevention & Scientific Integrity
 - Never fabricate upstream Kaggle URLs or licenses not present in verified logs; mark unverified metadata explicitly.

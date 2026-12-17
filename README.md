@@ -130,7 +130,7 @@ Proyek ini menggunakan bundel input Kaggle `/kaggle/input/datasets/loliwibu/day-
 
 | Folder di Bundel | File & Jumlah Baris | Peran di Proyek | Sumber Hulu Asli & Status Verifikasi |
 |---|---|---|---|
-| `ai_task_priority` | `daily_life_tasks_10000.csv` (`10.000` baris; `Task`, `Category`, `Priority`) | **Korpus Utama (Dilatih & Dievaluasi)** | **URL & penulis Kaggle hulu asli belum terverifikasi** di log eksperimen lokal. Diperlukan konfirmasi tautan halaman dataset asli oleh pemilik proyek sebelum publikasi komersial. |
+| `ai_task_priority` | `daily_life_tasks_10000.csv` (`10.000` baris; `Task`, `Category`, `Priority`) | **Korpus Utama (Dilatih & Dievaluasi)** | **Terverifikasi:** [AI Task Priority Prediction Dataset — `ahsankhan999/ai-task-priority-prediction-dataset` (Kaggle)](https://www.kaggle.com/datasets/ahsankhan999/ai-task-priority-prediction-dataset) |
 | `task_scheduling_priority` | `cloud_task_scheduling_dataset.csv` (`1.000`) & `cloud_task_scheduling_dataset_20k.csv` (`20.000`) | **Diaudit Terpisah (Tidak Dilatih — 2 kelas cloud VM)** | **Terverifikasi:** [Cloud Task Scheduling Dataset — `ziya07/cloud-task-scheduling-dataset` (Kaggle)](https://www.kaggle.com/datasets/ziya07/cloud-task-scheduling-dataset) |
 | `oulad_full_32k_students` | 7 tabel CSV (`studentVle.csv` 10,65 juta baris, `studentInfo.csv` 32.593 baris, dll.) | **Diaudit Terpisah (Tidak Dilatih — tanpa kolom prioritas)** | **Terverifikasi:** [Open University Learning Analytics Dataset (OULAD)](https://analyse.kmi.open.ac.uk/open_dataset) — Kuzilek, Hlosta & Zdrahal (2017), *Scientific Data* 4:170171. |
 
@@ -140,7 +140,7 @@ Proyek ini menggunakan bundel input Kaggle `/kaggle/input/datasets/loliwibu/day-
 
 - **OULAD (`oulad_full_32k_students`, sumber audit tambahan):** Dirilis di bawah lisensi **CC BY 4.0** oleh The Open University (Kuzilek et al., 2017).
 - **`task_scheduling_priority` (`ziya07/cloud-task-scheduling-dataset`):** Tautan sumber hulu terverifikasi di Kaggle; teks lisensi formal belum dicatat di `reports/dataset_audit.json` sehingga wajib diperiksa langsung di halaman Kaggle tersebut sebelum penggunaan komersial.
-- **`ai_task_priority` (`daily_life_tasks_10000.csv`):** **URL & lisensi hulu asli belum terverifikasi** di log eksperimen lokal. Pengguna wajib memverifikasi sumber & lisensi hulu sebelum penggunaan komersial.
+- **`ai_task_priority` (`ahsankhan999/ai-task-priority-prediction-dataset`):** Tautan sumber hulu terverifikasi di Kaggle; teks lisensi formal belum dicatat di `reports/dataset_audit.json` sehingga wajib diperiksa langsung di halaman Kaggle tersebut sebelum penggunaan komersial.
 - **Kode Proyek ini:** Dilisensikan di bawah **MIT License** ([LICENSE](LICENSE)).
 
 ## 15. Dataset Discovery dan Audit
@@ -412,7 +412,7 @@ Seluruh eksperimen dikunci pada `seed = 42` (`notebooks/day65_assignment_priorit
 2. **Ketidakseimbangan & Precision Kelas `LOW`:** *Precision* kelas `low` berada di `0,6266` karena *class-weighted loss* memprioritaskan *recall* (`0,8959`).
 3. **Tanpa Sinyal Tenggat Waktu Numerik di Model:** Kolom `deadline_note` di UI saat ini bersifat catatan kontekstual antrean, belum menjadi fitur numerik terlatih karena dataset sumber tidak memiliki kolom tanggal tenggat.
 4. **Domain Bahasa Inggris:** Teks tugas berbahasa Indonesia berada di luar kosakata TF-IDF latih (`128` fitur).
-5. **Sumber & Lisensi Hulu Dataset Utama Belum Lengkap:** Tautan hulu `task_scheduling_priority` (`ziya07/cloud-task-scheduling-dataset`) dan OULAD sudah terverifikasi, namun URL & lisensi Kaggle hulu asli untuk `daily_life_tasks_10000.csv` belum tercatat secara formal di `reports/dataset_audit.json`.
+5. **Teks Lisensi Formal Kaggle Belum Tercatat di JSON Audit:** Seluruh 3 tautan sumber hulu (`ahsankhan999/ai-task-priority-prediction-dataset`, `ziya07/cloud-task-scheduling-dataset`, dan OULAD) sudah terverifikasi, namun teks lisensi resmi kedua dataset Kaggle perlu diperiksa langsung di halaman Kaggle masing-masing sebelum penggunaan komersial.
 
 ## 40. Claim Boundaries
 
@@ -441,7 +441,7 @@ Seluruh eksperimen dikunci pada `seed = 42` (`notebooks/day65_assignment_priorit
 - **Lisensi Kode:** MIT License ([LICENSE](LICENSE)).
 - **Atribusi Dataset Audit OULAD:** Open University Learning Analytics Dataset ([https://analyse.kmi.open.ac.uk/open_dataset](https://analyse.kmi.open.ac.uk/open_dataset)), Kuzilek et al. (2017), CC BY 4.0.
 - **Atribusi Dataset Audit Cloud Scheduling (`task_scheduling_priority`):** [`ziya07/cloud-task-scheduling-dataset`](https://www.kaggle.com/datasets/ziya07/cloud-task-scheduling-dataset) (Kaggle; periksa lisensi di halaman sumber).
-- **Atribusi Dataset Utama (`daily_life_tasks_10000.csv`):** Status URL & lisensi hulu asli **belum terverifikasi** — lihat [docs/id/dataset_provenance.md](docs/id/dataset_provenance.md).
+- **Atribusi Dataset Utama (`ai_task_priority` / `daily_life_tasks_10000.csv`):** [`ahsankhan999/ai-task-priority-prediction-dataset`](https://www.kaggle.com/datasets/ahsankhan999/ai-task-priority-prediction-dataset) (Kaggle; periksa lisensi di halaman sumber).
 
 ## 45. References dan Additional Documentation
 
