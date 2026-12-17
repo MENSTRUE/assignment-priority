@@ -9,6 +9,12 @@
 
 > **Navigasi Dokumentasi Lengkap:** [Dokumentasi Bahasa Indonesia (`docs/id/README.md`)](docs/id/README.md) · [English Documentation (`docs/en/README.md`)](docs/en/README.md) · [Panduan Coding Agent (`AGENTS.md`)](AGENTS.md)
 
+## Live Application Preview — Assignment Priority Studio
+
+![Assignment Priority Studio Live Screenshot](assets/screenshots/live_demo_studio.png)
+
+*Gambar 0 (`assets/screenshots/live_demo_studio.png`): Tangkapan layar aplikasi **Assignment Priority Studio** berjalan lokal di `http://localhost:8000` (`ONNX READY`) — menampilkan triase tugas singkat `Watch TV` sebagai **`LOW` (`99.8%` · `CONFIDENT`, Urgency `0`)** dengan sinyal kata kunci `watch 1.00`, antrean otomatis terurut **Prioritized Study Queue** (`6` tugas; `HIGH 5 | MED 0 | LOW 1`), rincian latensi CPU **`0.45 ms`** (`ENCODE 0.23 ms`, `ONNX 0.14 ms`, `POST 0.08 ms`), metrik *Held-Out Test* (`0.8742` Macro-F1, `90.1%` Bal Acc), serta benchmark **Validation Macro-F1**.*
+
 ---
 
 ## 1. Project Title dan Identitas Proyek
@@ -75,7 +81,7 @@ Penumpukan tugas kuliah, tenggat proyek, dan aktivitas harian sering memicu kele
 | Backend FastAPI Modular + API Tests | **Implemented & Verified** | `backend/app/main.py`, `backend/tests/test_api.py` (`5/5` passed) |
 | Script Verifikasi Repository | **Implemented & Verified** | `scripts/verify_repo.py` (`VERIFY PASS`) |
 | Frontend Assignment Priority Studio | **Implemented & Verified** | `frontend/src/pages/DashboardPage.tsx`, teruji live di `http://localhost:8000` (`ONNX READY`, `Watch TV -> LOW 99.8%`, `0.45 ms`) |
-| Screenshot Live di `assets/screenshots/` | **Belum Tersimpan di Repo** | Aplikasi sudah diuji lokal, namun berkas gambar screenshot belum di-commit ke `assets/screenshots/` (saat ini berisi `.gitkeep`) |
+| Screenshot Live Aplikasi | **Implemented & Verified** | `assets/screenshots/live_demo_studio.png` (disematkan di atas README ini) |
 | Dokumentasi Bilingual (`docs/id` & `docs/en`) | **Implemented & Verified** | `README.md` (45 bagian), `AGENTS.md`, README komponen, serta `docs/id/` & `docs/en/` |
 | Sinkronisasi Kalender / LMS & Preset Singkat v2 | **Planned (Belum Diimplementasikan)** | Tercatat pada Bagian 39–41 (*Limitations & Roadmap*) |
 
@@ -285,7 +291,7 @@ Antarmuka **Assignment Priority Studio** (`frontend/src/`) menggunakan tata leta
 2. **TriageViewport (Tengah):** Kartu keputusan prioritas (`HIGH/MEDIUM/LOW` + skor urgensi `0–100`), 3 grafik probabilitas kelas, chip *Matched TF-IDF Signal Terms*, dan **Prioritized Study Queue** interaktif (filter, centang selesai, progress bar, hapus, ekspor CSV).
 3. **TelemetryRail (Kanan):** Rincian latensi CPU (`ENCODE`, `ONNX`, `POST`), komposisi antrean (`HIGH / MED / LOW`), KPI *Held-Out Test* & *Per-Class F1*, serta benchmark *Validation Macro-F1*.
 
-*(Status aset screenshot: aplikasi sudah diverifikasi berjalan lokal di `http://localhost:8000`, namun tangkapan layar aplikasi belum disimpan ke folder `assets/screenshots/` di repository.)*
+*(Tangkapan layar live aplikasi tersimpan di `assets/screenshots/live_demo_studio.png` dan ditampilkan di bagian atas README ini.)*
 
 ## 31. Repository Structure Aktual
 
