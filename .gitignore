@@ -1,0 +1,25 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Datasets (never commit raw datasets)
+datasets/
+*.zip
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
